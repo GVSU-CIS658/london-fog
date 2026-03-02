@@ -18,7 +18,7 @@ Before you begin, ensure you have a Node.js environment set up. You have two opt
 To get started, clone this repository to your local machine and install the required dependencies:
 
 ```bash
-git clone git@github.com:GVSU-CIS371/london-fog.git
+git clone git@github.com:GVSU-CIS658/london-fog.git
 cd london-fog
 npm install
 ```
